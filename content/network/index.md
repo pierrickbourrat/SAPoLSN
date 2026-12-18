@@ -1,23 +1,44 @@
 ---
-title: Network
-date: 2022-10-24
-
-type: landing
-
-sections:
-  - block: people
-    content:
-      title: Network
-      # Choose which groups/teams of users to display.
-      #   Edit `user_groups` in each user's profile to add them to one or more of these groups.
-      user_groups:
-          - Instructors
-          - Members
-          - Student Ambassadors
-      sort_by: Params.last_name
-      sort_ascending: true
-    design:
-      show_interests: false
-      show_role: true
-      show_social: true
+title: "Network"
 ---
+
+<h3>Instructors</h3>
+<div class="people-grid">
+<div class="person-card"><img alt="Gunnar Babcock" loading="lazy" src="../media-migrated/11ff772970-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_66048_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/gunnar-babcock/">Gunnar Babcock</a></h4><p>Cornell University</p></div>
+<div class="person-card"><img alt="Andrew Barron" loading="lazy" src="../media-migrated/eca43d3ece-avatar_hubfbd7e48ed86aec298be4b885c9b91e3_131591_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/andrew-barron/">Andrew Barron</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Marta Halina" loading="lazy" src="../media-migrated/8dde84618b-avatar_hu99b8041795bd65e017cf9db2f1131253_8409_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/marta-halina/">Marta Halina</a></h4><p>University of Cambridge</p></div>
+<div class="person-card"><img alt="Luke Kersten" loading="lazy" src="../media-migrated/7e78d8b03f-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_103515_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/luke-kersten/">Luke Kersten</a></h4><p>University of Alberta</p></div>
+<div class="person-card"><img alt="Christopher Hunter Lean" loading="lazy" src="../media-migrated/40e8efd0ae-avatar_hu20668df907870d05a3a5386bad3870af_27804_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/christopher-hunter-lean/">Christopher Hunter Lean</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Susana Monsó" loading="lazy" src="../media-migrated/0b4103f7f2-avatar_hu6e2e1c6071327b023e0f36d3636f3cdf_1017413_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/susana-monso/">Susana Monsó</a></h4><p>Universidad Nacional de Educación a Distancia (UNED)</p></div>
+<div class="person-card"><img alt="Kathryn Nave" loading="lazy" src="../media-migrated/be66670192-avatar_hu072aaa32da65f820c2a5806eed8169b2_49304_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/kathryn-nave/">Kathryn Nave</a></h4><p>The University of Edinburgh</p></div>
+<div class="person-card"><img alt="Laura Nuño de la Rosa" loading="lazy" src="../media-migrated/ece8c1a01e-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_344116_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/laura-nuno-de-la-rosa/">Laura Nuño de la Rosa</a></h4><p>Spanish National Research Council (CISC)</p></div>
+<div class="person-card"><img alt="Miguel Segundo Ortín" loading="lazy" src="../media-migrated/99b3698122-avatar_hu38b2579adbdf79bb4173496468a4acc8_8993618_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/miguel-segundo-ortin/">Miguel Segundo Ortín</a></h4><p>Universidad de Murcia (Spain)</p></div>
+<div class="person-card"><img alt="Yafeng Shan" loading="lazy" src="../media-migrated/4cad32cb28-avatar_hu4177091f782b1015be1f6e88a902c402_61430_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/yafeng-shan/">Yafeng Shan</a></h4><p>The Hong Kong University of Science and Technology</p></div>
+<div class="person-card"><img alt="Matthew Sims" loading="lazy" src="../media-migrated/501d331bfb-avatar_hu53be49fa3603dd07f575338d9aa8b234_11901_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/matthew-sims/">Matthew Sims</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Cristina Villegas" loading="lazy" src="../media-migrated/ae34aa68c3-avatar_hu711c0b0f8c95508246404f5628e51a1d_1725737_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/cristina-villegas/">Cristina Villegas</a></h4><p>Konrad Lorenz Institute for Evolution and Cognition Research</p></div>
+<div class="person-card"><img alt="Rob Wilson" loading="lazy" src="../media-migrated/ea8e5652a0-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_76568_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/rob-wilson/">Rob Wilson</a></h4><p>University of Western Australia</p></div>
+</div>
+<h3>Members</h3>
+<div class="people-grid">
+<div class="person-card"><img alt="Rachael Brown" loading="lazy" src="../media-migrated/6466687b4e-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_70193_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/rachael-brown/">Rachael Brown</a></h4><p>Australian National University</p></div>
+<div class="person-card"><img alt="Zhixiang Cheng" loading="lazy" src="../media-migrated/2d72ea2a6a-avatar_hu05ab0f0cf22966b2851e6b758dffb8f2_128143_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/zhixiang-cheng/">Zhixiang Cheng</a></h4><p>Tsinghua University</p></div>
+<div class="person-card"><img alt="Regina Fabry" loading="lazy" src="../media-migrated/bbc23c4a77-avatar_hub02195785fa659a8a2ff594012cb3c4e_17265_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/regina-fabry/">Regina Fabry</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Wei Fang" loading="lazy" src="../media-migrated/2b04a0994e-avatar_hu699493c6697de7e4bce2b98ae9ba989b_33767_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/wei-fang/">Wei Fang</a></h4><p>Sun Yat-sen University</p></div>
+<div class="person-card"><img alt="Alexander James Gillett" loading="lazy" src="../media-migrated/0542213f68-avatar_huabc2fa55e1815be4f04341d8ea5864bf_15006_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/alexander-james-gillett/">Alexander James Gillett</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="David M. Kaplan" loading="lazy" src="../media-migrated/cf6e1cb150-avatar_hudd3d59d5c54d1b2b4e2e27b302134be5_468921_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/david-m.-kaplan/">David M. Kaplan</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Richard Menary" loading="lazy" src="../media-migrated/16ac1a8bf5-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_77632_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/richard-menary/">Richard Menary</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Emily C. Parke" loading="lazy" src="../media-migrated/430ca04e78-avatar_hu10f995699d83b72e4f7fe4af1c1070ee_39935_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/emily-c.-parke/">Emily C. Parke</a></h4><p>Waipapa Taumata Rau | University of Auckland</p></div>
+<div class="person-card"><img alt="David Raubenheimer" loading="lazy" src="../media-migrated/f7dbee0a17-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_690844_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/david-raubenheimer/">David Raubenheimer</a></h4><p>University of Sydney</p></div>
+<div class="person-card"><img alt="Peter Takacs" loading="lazy" src="../media-migrated/55fe4dc083-avatar_hu0503ebf29352a56ad48c4c718ff5f2c4_16081_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/peter-takacs/">Peter Takacs</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Wei Wang" loading="lazy" src="../media-migrated/41a8fe38d4-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_188180_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/wei-wang/">Wei Wang</a></h4><p>Tsinghua University</p></div>
+</div>
+<h3>Student Ambassadors</h3>
+<div class="people-grid">
+<div class="person-card"><img alt="Pau Bardi" loading="lazy" src="../media-migrated/e0a2343f4c-avatar_hu93f75803932267ca0f266ea3a91c0f19_241954_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/pau-bardi/">Pau Bardi</a></h4><p>Universitat Pompeu Fabra</p></div>
+<div class="person-card"><div class="person-initials">AC</div><h4><a href="../author/angelica-corey-breviario/">Angelica Corey Breviario</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Yian Chen" loading="lazy" src="../media-migrated/159b5d27da-avatar_huf3fd5aa47e08a6fbc89b4bbf887ecd2b_2991200_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/yian-chen/">Yian Chen</a></h4><p>Renmin University of China</p></div>
+<div class="person-card"><img alt="Xingyi Li" loading="lazy" src="../media-migrated/3c6385c596-avatar_hud6efa7ab50ea5fe863d855da6fb0dcc8_3418401_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/xingyi-li/">Xingyi Li</a></h4><p>Fudan University</p></div>
+<div class="person-card"><img alt="Tianqin Ren" loading="lazy" src="../media-migrated/5381c0b705-avatar_hu9f9d7677e1eea85e2e24c32c73b6e1e0_7527408_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/tianqin-ren/">Tianqin Ren</a></h4><p>University of Missouri</p></div>
+<div class="person-card"><img alt="Kangqiao Wang" loading="lazy" src="../media-migrated/dc3e515f8d-avatar_huf54522557bd15add4c70eb1ee0f8530e_667358_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/kangqiao-wang/">Kangqiao Wang</a></h4><p>Macquarie University</p></div>
+<div class="person-card"><img alt="Qian Zhang" loading="lazy" src="../media-migrated/565481d258-avatar_hu916b8f79b6b957badfcf6518ac1b0d1d_36513_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/qian-zhang/">Qian Zhang</a></h4><p>Renmin University of China</p></div>
+</div>

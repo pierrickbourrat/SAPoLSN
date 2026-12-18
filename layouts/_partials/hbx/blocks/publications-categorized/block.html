@@ -1,0 +1,16 @@
+{{/* Publications grouped by category (as on CV), numbers strictly
+     decreasing within each category, number before authors (citation view). */}}
+{{ $categories := slice "Book" "Journal Articles" "Book Chapters" "Encyclopedia Entries" "Thesis" "Book Reviews" "Commentaries" "Other" }}
+{{ $pubs := where site.RegularPages "Section" "publication" }}
+<div class="mx-auto container max-w-6xl px-4">
+  {{ range $cat := $categories }}
+    {{ $items := where $pubs "Params.pub_category" $cat }}
+    {{ $items = sort $items "Params.pub_number" "desc" }}
+    {{ with $items }}
+    <h2 class="mt-10 mb-4 text-2xl font-bold text-gray-900 dark:text-white">{{ $cat }}</h2>
+    {{ range . }}
+      {{ partial "views/citation" (dict "item" .) }}
+    {{ end }}
+    {{ end }}
+  {{ end }}
+</div>

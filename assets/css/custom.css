@@ -1,0 +1,148 @@
+section.pub-title .flex .mb-6 {
+  font-size: 3.5rem !important;
+  margin-bottom: 0rem !important;
+  font-weight: bold;
+  line-height: 1.2;
+}
+/* Target only the collection section after pub-title on publications page */
+section.pub-title + section#section-collection .mt-16 {
+  margin-top: 0.0rem !important;  /* ~8px */
+}
+section.pub-title + section#section-collection .sm\:mt-20 {
+  margin-top: 0.0rem !important;  /* Override responsive variant */
+}
+/* SAPoLSN redesign 2026-12-18: migrated Wowchemy HTML on Kit minimal.
+   Research-lab style people grid; no Bootstrap/FontAwesome in Kit. */
+.people-widget{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem 2rem}
+.people-widget>.col-md-12{flex:0 0 100%;text-align:center;margin-top:1.5rem}
+.people-widget>.col-md-12 h2{font-size:1.6rem;font-weight:700;margin:0}
+.people-person{width:180px;text-align:center}
+.people-person img.avatar{width:120px;height:120px;object-fit:cover;border-radius:9999px;margin:0 auto}
+.portrait-title h2{font-size:1rem;font-weight:600;margin:.6rem 0 .15rem;line-height:1.3}
+.portrait-title h3{font-size:.85rem;font-weight:400;opacity:.75;margin:0;line-height:1.35}
+.network-icon{display:none}
+.page-body img{max-width:min(720px,100%);height:auto;border-radius:.75rem}
+.people-person img.avatar{max-width:120px}
+.carousel-indicators,.carousel-control-prev,.carousel-control-next{display:none}
+/* Vision slider: dark overlay, white text + shadow, readable on any photo */
+.vision-slider{position:relative;border-radius:1rem;overflow:hidden;height:min(460px,70vh);min-height:340px;background:#111}
+.vision-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity .6s;pointer-events:none}
+.vision-slide.active{opacity:1;pointer-events:auto}
+.vision-overlay{position:absolute;inset:0;background:rgba(0,0,0,.55);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:2rem 3.5rem}
+.vision-overlay h2{color:#fff;font-size:2rem;font-weight:700;margin:0 0 .8rem;text-shadow:0 2px 12px rgba(0,0,0,.9),0 0 3px #000}
+.vision-overlay p{color:#fff;font-size:1.15rem;line-height:1.55;max-width:44rem;margin:0;text-shadow:0 2px 10px rgba(0,0,0,.95),0 0 3px #000}
+.vision-overlay a.btn{margin-top:1.2rem;background:#fff;color:#111;padding:.55rem 1.2rem;border-radius:9999px;font-weight:600;text-decoration:none}
+.vision-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;background:rgba(0,0,0,.55);color:#fff;border:0;width:2.6rem;height:2.6rem;border-radius:9999px;font-size:1.3rem;cursor:pointer}
+.vision-prev{left:.8rem}.vision-next{right:.8rem}
+.vision-dots{position:absolute;bottom:.9rem;left:0;right:0;z-index:3;display:flex;justify-content:center;gap:.5rem}
+.vision-dots button{width:.65rem;height:.65rem;border-radius:9999px;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0}
+.vision-dots button.active{background:#fff}
+/* People cards 2026-12-18 */
+.people-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.25rem;margin:1rem 0 2.5rem}
+.person-card{background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.25);border-radius:1rem;padding:1.25rem;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.person-card img{width:140px;height:140px;object-fit:cover;border-radius:9999px;margin:0 auto .8rem;display:block}
+.person-initials{width:140px;height:140px;border-radius:9999px;margin:0 auto .8rem;display:flex;align-items:center;justify-content:center;font-size:2.6rem;font-weight:700;background:linear-gradient(135deg,#2563eb,#16a34a);color:#fff}
+.person-card h4{font-size:1.05rem;font-weight:700;margin:.2rem 0 .5rem;line-height:1.3}
+.person-card p{font-size:.9rem;line-height:1.5;opacity:.85;margin:0;text-align:left}
+.people-widget{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.25rem;justify-items:stretch}
+.people-widget>.col-md-12{grid-column:1/-1;text-align:center;margin-top:1.5rem}
+.people-person{width:auto!important;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.25);border-radius:1rem;padding:1.25rem 1rem;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.12)}
+.people-person img.avatar{width:130px;height:130px;object-fit:cover;border-radius:9999px;margin:0 auto .7rem;display:block;max-width:130px}
+.people-person .person-initials{width:130px;height:130px}
+.network-icon{display:none!important}
+/* SAPoLSN institutions/people homogenised 2026-12-19 */
+.institution-title,.people-grid+h3,h3{font-size:1.6rem;font-weight:700;line-height:1.3}
+.institution-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem;margin:1rem 0 2.5rem}
+.institution-card{background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.25);border-radius:1rem;padding:1.25rem;text-align:center;box-shadow:0 2px 10px rgba(0,0,0,.12);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:190px}
+.institution-card a{display:block;width:100%}
+.institution-card img{width:100%;height:130px;object-fit:contain;background:#fff;border-radius:.5rem;padding:.5rem;box-sizing:border-box}
+.institution-affiliation{font-size:.9rem;opacity:.85;margin-top:.7rem}
+.institution-name{font-size:1.05rem;font-weight:700;line-height:1.35}
+.person-card p{text-align:center}
+/* SAPoLSN hero side-by-side 2026-12-19 */
+.sapolsn-hero{display:flex;align-items:center;gap:2.5rem;max-width:1100px;margin:0 auto}
+.sapolsn-hero-logo{flex:1 1 46%;animation:sapolsn-slide-left .8s ease both}
+.sapolsn-hero-text{flex:1 1 54%;font-size:1.15rem;line-height:1.65;animation:sapolsn-slide-right .8s ease both}
+.sapolsn-hero-logo img{width:100%;height:auto}
+@keyframes sapolsn-slide-left{from{opacity:0;transform:translateX(-32px)}to{opacity:1;transform:none}}
+@keyframes sapolsn-slide-right{from{opacity:0;transform:translateX(32px)}to{opacity:1;transform:none}}
+@media (max-width:767px){.sapolsn-hero{flex-direction:column;gap:1rem;text-align:center}}
+/* SAPoLSN dates/spacing/institution tiles 2026-12-19c */
+article main>h1{margin-top:.25rem!important;margin-bottom:.35rem!important;line-height:1.15}
+article main>h1+div{margin-top:.25rem!important;margin-bottom:1.25rem!important}
+article main .prose>h3:first-child{margin-top:.5rem}
+.institution-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;margin:.75rem 0 2.25rem;align-items:stretch}
+.institution-card{height:210px;min-height:210px;padding:1rem;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.6rem}
+.institution-card a{display:flex;align-items:center;justify-content:center;width:100%;flex:1 1 auto;min-height:0}
+.institution-card img{background:#fff;border-radius:.5rem;padding:.4rem;box-sizing:border-box;object-fit:contain}
+.institution-card img.logo-circle{width:150px;height:150px;max-width:100%;border-radius:50%}
+.institution-card img.logo-wide{width:100%;max-width:300px;height:auto;max-height:150px}
+.institution-card img.logo-banner{width:100%;max-width:320px;height:auto;max-height:150px;padding:0}
+.institution-affiliation{margin-top:0;flex:0 0 auto}
+@media (max-width:900px){.institution-grid{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
+/* SAPoLSN institution tiles longer 2026-12-19d */
+.institution-grid{width:min(1160px,94vw);position:relative;left:50%;transform:translateX(-50%);grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.institution-card{height:250px;min-height:250px;padding:1.1rem}
+.institution-card img.logo-circle{width:165px;height:165px}
+.institution-card img.logo-wide{width:100%;max-width:none;max-height:185px;padding:.55rem}
+.institution-card img.logo-banner{width:100%;max-width:none;max-height:185px}
+@media (max-width:900px){.institution-grid{grid-template-columns:repeat(auto-fill,minmax(260px,1fr));width:min(760px,94vw)}}
+@media (max-width:560px){.institution-grid{grid-template-columns:1fr}.institution-card{height:230px;min-height:230px}}
+/* SAPoLSN events spacing 2026-12-19e */
+#talk_list{display:grid;grid-template-columns:5.5rem 1fr;gap:.25rem 1.25rem;margin:0 0 1.1rem;align-items:start}
+#talk_list>div>h3{margin:.15rem 0 0;font-size:1.35rem}
+.stream-item{display:flex;gap:1rem;align-items:flex-start;margin:0 0 .8rem;padding-bottom:.8rem;border-bottom:1px solid rgba(127,127,127,.22)}
+.stream-item:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.stream-item .media-body{flex:1 1 auto;min-width:0}
+.stream-item .article-title{font-size:1.12rem;font-weight:700;line-height:1.3;margin:0}
+.stream-item .article-style{margin:.15rem 0 0;line-height:1.4}
+.stream-item .stream-meta,.stream-item .article-metadata{margin:.15rem 0 0;font-size:.92rem;line-height:1.4;opacity:.85}
+.stream-item img{width:96px;height:96px;object-fit:cover;margin:0;border-radius:.5rem}
+.featured-image-wrapper{margin:.25rem auto 1rem!important;max-width:520px!important}
+.featured-image-wrapper img.featured-image{display:block;margin:0 auto;max-height:540px;width:auto;max-width:100%;object-fit:contain}
+.article-style p{margin:.55rem 0;line-height:1.6}
+.article-style ul,.article-style ol{margin:.35rem 0 .8rem}
+.article-style li{margin:.12rem 0;line-height:1.55}
+@media (max-width:640px){#talk_list{grid-template-columns:1fr;gap:.35rem}.stream-item img{width:72px;height:72px}}
+/* SAPoLSN events posters uniform 2026-12-19g */
+#talk_list{display:block;width:min(1060px,94vw);margin:0 0 1.6rem 50%;transform:translateX(-50%)}
+#talk_list>div>h3{margin:0 0 .7rem;font-size:1.5rem}
+#talk_list .col-lg-10{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;align-items:stretch}
+.stream-item{display:flex;flex-direction:column;gap:.7rem;margin:0;padding:.8rem;border:1px solid rgba(127,127,127,.28);border-radius:.8rem;background:rgba(127,127,127,.06);height:100%}
+.stream-item .ml-3{order:-1;flex:0 0 auto}
+.stream-item .ml-3 a{display:block}
+.stream-item img{width:100%!important;height:330px!important;aspect-ratio:2/3;object-fit:cover;object-position:top center;display:block;margin:0;border-radius:.5rem}
+.stream-item .media-body{flex:1 1 auto;min-width:0}
+article:has(#talk_list)>h1{display:none}
+.page-body:has(#talk_list){margin-top:1rem;margin-bottom:1rem}
+@media (max-width:760px){#talk_list .col-lg-10{grid-template-columns:1fr}.stream-item img{height:360px!important}}
+/* SAPoLSN event tiles centre/no-underline 2026-12-19i */
+.stream-item .ml-3{text-align:center}
+.stream-item .ml-3 a{display:block;text-align:center}
+.stream-item img{margin:0 auto!important;object-position:center center!important}
+.stream-item .article-title a,.stream-item .summary-link{text-decoration:none!important}
+.stream-item .article-title a:hover,.stream-item .summary-link:hover{text-decoration:none!important}
+/* SAPoLSN event tile title sub-tile 2026-12-19j */
+.stream-item{align-items:stretch}
+.stream-item .ml-3{width:100%;align-self:stretch;display:flex;justify-content:center}
+.stream-item img{width:220px!important;max-width:100%;height:330px!important;margin:0 auto!important;object-position:center center!important}
+.stream-item .media-body{width:100%;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:.4rem;padding:1rem 1.15rem 1.05rem;border:1px solid rgba(127,127,127,.24);border-radius:.65rem;background:rgba(127,127,127,.09);box-shadow:inset 0 1px 0 rgba(255,255,255,.05);transition:border-color .15s ease,background .15s ease}
+.stream-item:hover .media-body{border-color:rgba(127,127,127,.45);background:rgba(127,127,127,.13)}
+.stream-item .article-title{margin:0 auto;text-align:center;font-size:1.28rem;font-weight:700;line-height:1.25;letter-spacing:.01em;text-wrap:balance}
+.stream-item .article-title a{display:block;text-align:center}
+.stream-item .article-title::after{content:"";display:block;width:2.3rem;height:2px;margin:.6rem auto 0;border-radius:2px;background:currentColor;opacity:.35}
+.stream-item .summary-link{display:block;text-align:center}
+.stream-item .article-style{margin:0;text-align:center;font-size:1.02rem;line-height:1.4;text-wrap:balance}
+.stream-item .stream-meta,.stream-item .article-metadata{margin:0;text-align:center;font-size:.9rem;line-height:1.5;opacity:.78;text-wrap:balance}
+.stream-item .article-title a:focus-visible,.stream-item .summary-link:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:.25rem}
+@media (max-width:760px){.stream-item .media-body{padding:.9rem 1rem}.stream-item .article-title{font-size:1.2rem}.stream-item img{width:240px!important;height:360px!important}}
+
+/* SAPoLSN event tiles read-more + consistent spacing 2026-12-19p */
+.stream-item{padding:1rem!important;gap:1rem!important}
+.stream-item .media-body{justify-content:flex-start!important}
+.stream-item .event-read-more{margin-top:auto;padding-top:.7rem;font-weight:600;font-size:.98rem;text-decoration:none!important}
+.stream-item .event-read-more:hover{text-decoration:underline!important}
+.stream-item .event-read-more:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:.25rem}
+
+/* SAPoLSN event date/place separator 2026-12-19r */
+.stream-item .middot-divider{display:inline-block;margin:0 .45rem;font-size:1.15em;line-height:1;vertical-align:middle;opacity:.9}

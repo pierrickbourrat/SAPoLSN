@@ -1,30 +1,22 @@
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
-
 main:
   - name: Vision
-    url: vision
+    url: /vision/
     weight: 10
- # - name: News
-    # url: post
-    # weight: 20
   - name: Institutions
-    url: institutions
-    weight: 22
+    url: /institutions/
+    weight: 20
   - name: Organisation
-    url: organisation
-    weight: 25
-  - name: Network
-    url: network
+    url: /organisation/
     weight: 30
-  - name: Events
-    url: event
+  - name: Network
+    url: /network/
     weight: 40
-  # - name: Publications
-    # url: publication
-    # weight: 50
+  - name: Events
+    url: /event/
+    weight: 50
   - name: Contact
-    url: contact
+    url: /contact/
     weight: 60
+  - name: TMB
+    url: https://tmbiosci.org/
+    weight: 70

@@ -1,64 +1,10 @@
 ---
-title: Tour
-date: 2022-10-24
-
-type: landing
-
-sections:
-  - block: slider
-    content:
-      slides:
-      - title: Origins
-        content: SAPoLSN was established in 2023 by Pierrick Bourrat and Qiaoying Lu. Soon after, Mingjun Zhang joined the innitiative. SAPoLSN was developed under the guidance of Professor Chuang Liu (Fudan University/CASIP) and Emeritus Professor Paul Griffiths.
-        align: center
-        background:
-          image:
-            filename: coders.jpg
-            filters:
-              brightness: 0.7
-          position: right
-          color: '#666'
-      - title: Inaugural Workshop 
-        content: In November 2023, we held our inaugural workshop with the generous funding of Paul Griffiths and the Agency & Ethics Macquarie Centre.
-        align: center
-        background:
-          image:
-            filename: workshop.jpg
-            filters:
-              brightness: 0.7
-          position: right
-          color: '#666'
-      - title: What We Do
-        content: The SAPoLSN is organised around two yearly activities -- A summer school and a workshop organised in turn by Macquarie, Peking and Fudan.
-        align: left
-        background:
-          image:
-            filename: contact.jpg
-            filters:
-              brightness: 0.7
-          position: center
-          color: '#555'
-      - title: The Future
-        content: We aim to mentor a new generation of researchers in philosophy of life sciences and foster collaboration between philosophers and philosophically-oriented scientists.
-        align: right
-        background:
-          image:
-            filename: welcome.jpg
-            filters:
-              brightness: 0.5
-          position: center
-          color: '#333'
-        link:
-          icon: graduation-cap
-          icon_pack: fas
-          text: Contact us
-          url: ../contact/
-    design:
-      # Slide height is automatic unless you force a specific height (e.g. '400px')
-      slide_height: ''
-      is_fullscreen: true
-      # Automatically transition through slides?
-      loop: false
-      # Duration of transition between slides (in ms)
-      interval: 2000
+title: "Vision"
 ---
+<div class="vision-slider" id="vision-slider">
+<div class="vision-slide active" style="background-image:url(../media-migrated/bc0b09fada-coders.jpg)"><div class="vision-overlay"><h2>Vision</h2><p>SAPoLSN was established in 2023 by Pierrick Bourrat and Qiaoying Lu. Soon after, Mingjun Zhang joined the initiative. SAPoLSN was developed under the guidance of Professor Chuang Liu (Fudan University/CASIP) and Emeritus Professor Paul Griffiths.</p></div></div>
+<div class="vision-slide" style="background-image:url(../media-migrated/64aebdd094-workshop.jpg)"><div class="vision-overlay"><h2>Inaugural Workshop</h2><p>In November 2023, we held our inaugural workshop with the generous funding of Paul Griffiths and the Agency &amp; Ethics Macquarie Centre.</p></div></div>
+<div class="vision-slide" style="background-image:url(../media-migrated/77ae322140-contact.jpg)"><div class="vision-overlay"><h2>What We Do</h2><p>The SAPoLSN is organised around two yearly activities – A summer school and a workshop organised in turn by Macquarie, Peking and Fudan.</p></div></div>
+<div class="vision-slide" style="background-image:url(../media-migrated/5d4cfca252-welcome.jpg)"><div class="vision-overlay"><h2>The Future</h2><p>We aim to mentor a new generation of researchers in philosophy of life sciences and foster collaboration between philosophers and philosophically-oriented scientists.</p><a class="btn" href="../contact/">Contact us</a></div></div>
+<button class="vision-nav vision-prev" aria-label="Previous">&#8249;</button><button class="vision-nav vision-next" aria-label="Next">&#8250;</button><div class="vision-dots"></div></div>
+<script>(function(){var s=document.querySelectorAll('#vision-slider .vision-slide'),d=document.querySelector('#vision-slider .vision-dots'),i=0;s.forEach(function(_,n){var b=document.createElement('button');b.setAttribute('aria-label','Slide '+(n+1));if(n===0)b.className='active';b.onclick=function(){go(n)};d.appendChild(b)});function go(n){s[i].classList.remove('active');d.children[i].classList.remove('active');i=(n+s.length)%s.length;s[i].classList.add('active');d.children[i].classList.add('active')}document.querySelector('.vision-prev').onclick=function(){go(i-1)};document.querySelector('.vision-next').onclick=function(){go(i+1)};setInterval(function(){go(i+1)},7000)})();</script>
