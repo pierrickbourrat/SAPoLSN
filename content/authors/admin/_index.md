@@ -14,7 +14,7 @@ role: Macquarie University
 
 # Organizations/Affiliations
 organizations:
-  - name: Senior Lecturer
+  - name: Associate Professor
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -81,9 +81,9 @@ user_groups:
   - Founding Members
   - Organisers2026
 ---
-Pierrick is a Senior Lecturer and DECRA Fellow at Macquarie University, Sydney, Australia. He specialises in philosophy of biology. Together with Paul Griffiths, he head the [Theory and Method in Biosciences](https://tmbiosci.org/) group.
+Pierrick is an Associate Professor at Macquarie University, Sydney, Australia. He specialises in philosophy of biology. Together with Paul Griffiths, he heads the [Theory and Method in Biosciences](https://tmbiosci.org/) group. He co-founded the [Sino-Australian Philosophy of Life Sciences Network (SAPoLSN)](https://sapolsn.com/) with Qiaoying Lu (Peking University) and Mingjung Zhang (Fudan University).
 
-From 2017 to 2020 he was a Macquarie University Research Fellow. In 2015, he completed a PhD in philosophy of biology at the University of Sydney.
+Previously, he was a DECRA Fellow. From 2017 to 2020 he was a Macquarie University Research Fellow. In 2015, he completed a PhD in philosophy of biology at the University of Sydney.
 
 His work focuses on core concepts of evolutionary theory, such as fitness and heritability, as well as evolutionary transitions in individuality and causation.
 
