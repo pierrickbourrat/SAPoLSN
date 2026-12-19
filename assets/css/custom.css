@@ -190,3 +190,6 @@ article:has(#talk_list)>h1{display:none}
 #profile-page .col-lg-8>.row{flex-direction:column;gap:.4rem}
 #profile-page .col-md-5,#profile-page .col-md-7{flex:none;width:100%}
 }
+
+/* SAPoLSN author Latest widget removed 2026-12-19z */
+#profile-page .content-widget-hr{display:none!important}
