@@ -153,3 +153,15 @@ article:has(#talk_list)>h1{display:none}
 .sapolsn-hero-text{flex:1 1 44%}
 .sapolsn-hero-logo img{width:100%;min-width:280px;height:auto;margin:0 auto;max-width:none;border-radius:0}
 @media (max-width:767px){.sapolsn-hero{width:96vw;padding:1.5rem .5rem .5rem}.sapolsn-hero-logo{width:min(94vw,560px);flex:none}.sapolsn-hero-logo img{width:100%;min-width:0}}
+
+/* SAPoLSN author education alignment 2026-12-19x */
+.ul-edu{list-style:none!important;padding-left:0!important;margin:.4rem 0 0!important}
+.ul-edu>li{position:relative;padding-left:1.35rem;margin:0 0 .75rem!important;line-height:1.4}
+.ul-edu>li::before{content:"\2022";position:absolute;left:.2rem;top:0;line-height:1.4;opacity:.8}
+.ul-edu .fa-li{display:none!important}
+.ul-edu .description{margin:0}
+.ul-edu .description p{margin:0!important;line-height:1.4}
+.ul-edu p.course{font-weight:600}
+.ul-edu p.institution{opacity:.85}
+.ul-interests{margin:.4rem 0 0!important;padding-left:1.35rem}
+.ul-interests>li{margin:0 0 .3rem!important;line-height:1.4;padding-left:.15rem}
