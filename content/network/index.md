@@ -31,6 +31,7 @@ title: "Network"
 <div class="person-card"><img alt="David Raubenheimer" loading="lazy" src="../media-migrated/f7dbee0a17-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_690844_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/david-raubenheimer/">David Raubenheimer</a></h4><p>University of Sydney</p></div>
 <div class="person-card"><img alt="Peter Takacs" loading="lazy" src="../media-migrated/55fe4dc083-avatar_hu0503ebf29352a56ad48c4c718ff5f2c4_16081_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/peter-takacs/">Peter Takacs</a></h4><p>Macquarie University</p></div>
 <div class="person-card"><img alt="Wei Wang" loading="lazy" src="../media-migrated/41a8fe38d4-avatar_hu02aa61ae1d9de35cbe238d2676170cb9_188180_270x270_fill_q75_lanczos_center.jpg"/><h4><a href="../author/wei-wang/">Wei Wang</a></h4><p>Tsinghua University</p></div>
+<div class="person-card"><img alt="Yiwen Zhan" loading="lazy" src="../media-migrated/yiwen-zhan-avatar.jpg"/><h4><a href="../author/yiwen-zhan/">Yiwen Zhan</a></h4><p>Peking University</p></div>
 </div>
 <h3>Student Ambassadors</h3>
 <div class="people-grid">
