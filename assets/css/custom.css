@@ -215,14 +215,24 @@ a[href="https://hugoblox.com"]{display:none!important}
 .person-card .network-icon{position:relative;z-index:2;pointer-events:auto}
 .person-card .network-icon a{position:relative;z-index:3;pointer-events:auto}
 
-/* Advisors: four in one row on desktop 2026-12-28 */
-@media (min-width:900px){
-.people-grid--advisors{grid-template-columns:repeat(4,1fr);gap:1rem}
-.people-grid--advisors .person-card{padding:1rem .75rem}
-.people-grid--advisors .person-card img{width:110px;height:110px}
+/* Organisation tiles: advisors same size/length as founding members 2026-12-28 */
+.people-grid--founding,.people-grid--advisors{justify-content:center;grid-auto-rows:1fr}
+.people-grid--founding .person-card,.people-grid--advisors .person-card{height:100%;min-height:360px;box-sizing:border-box;padding:1.25rem;display:flex;flex-direction:column;align-items:center}
+.people-grid--founding .person-card img,.people-grid--advisors .person-card img{width:140px;height:140px}
+.people-grid--founding .network-icon,.people-grid--advisors .network-icon{margin-top:auto;padding-top:.8rem}
+@media (min-width:1200px){
+.people-grid--founding,.people-grid--advisors{width:min(1120px,94vw);position:relative;left:50%;transform:translateX(-50%);gap:1.25rem}
+.people-grid--founding{grid-template-columns:repeat(3,260px)}
+.people-grid--advisors{grid-template-columns:repeat(4,260px)}
+}
+@media (min-width:900px) and (max-width:1199px){
+.people-grid--founding,.people-grid--advisors{grid-template-columns:repeat(2,260px)}
 }
 @media (min-width:560px) and (max-width:899px){
-.people-grid--advisors{grid-template-columns:repeat(2,1fr)}
+.people-grid--founding,.people-grid--advisors{grid-template-columns:repeat(2,minmax(0,260px))}
+}
+@media (max-width:559px){
+.people-grid--founding,.people-grid--advisors{grid-template-columns:1fr}
 }
 
 /* Navbar logo emblem like TMB 2026-12-28 */
