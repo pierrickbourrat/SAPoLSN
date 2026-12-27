@@ -214,3 +214,13 @@ a[href="https://hugoblox.com"]{display:none!important}
 .person-card img,.person-card p,.person-card .person-initials{pointer-events:none}
 .person-card .network-icon{position:relative;z-index:2;pointer-events:auto}
 .person-card .network-icon a{position:relative;z-index:3;pointer-events:auto}
+
+/* Advisors: four in one row on desktop 2026-12-28 */
+@media (min-width:900px){
+.people-grid--advisors{grid-template-columns:repeat(4,1fr);gap:1rem}
+.people-grid--advisors .person-card{padding:1rem .75rem}
+.people-grid--advisors .person-card img{width:110px;height:110px}
+}
+@media (min-width:560px) and (max-width:899px){
+.people-grid--advisors{grid-template-columns:repeat(2,1fr)}
+}
