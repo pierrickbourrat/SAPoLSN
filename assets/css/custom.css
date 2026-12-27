@@ -198,3 +198,7 @@ article:has(#talk_list)>h1{display:none}
 .network-icon a{color:inherit;opacity:.8;font-size:1.25rem;line-height:1}
 .network-icon a:hover{opacity:1}
 #profile .network-icon{margin-top:1rem}
+
+/* Hide docs sidebar + search-modal attribution (Premium licence held) */
+.hb-sidebar-container{display:none!important}
+a[href="https://hugoblox.com"]{display:none!important}
