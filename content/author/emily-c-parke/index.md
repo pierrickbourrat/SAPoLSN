@@ -1,5 +1,6 @@
 ---
 title: "Emily C. Parke"
+aliases: ["/author/emily-c.-parke/"]
 ---
 
 <div class="page-body"><section class="pt-5" id="profile-page"><div class="container"><div class="row"><div class="col-12 col-lg-4"><div id="profile"><img alt="Emily C. Parke" class="avatar avatar-circle" height="270" src="../../media-migrated/430ca04e78-avatar_hu10f995699d83b72e4f7fe4af1c1070ee_39935_270x270_fill_q75_lanczos_center.jpg" style="max-width:100%;height:auto" width="270"/><div class="portrait-title"><h2>Emily C. Parke</h2><h3>Waipapa Taumata Rau | University of Auckland</h3><h3><span>Associate Professor</span></h3></div><ul aria-hidden="true" class="network-icon"><li><a aria-label="envelope" href="mailto:e.parke@auckland.ac.nz"><i class="fas fa-envelope big-icon"></i></a></li><li><a aria-label="google-scholar" href="https://scholar.google.com/citations?user=8bK9lnkAAAAJ&amp;hl=en" rel="noopener" target="_blank"><i class="ai ai-google-scholar big-icon"></i></a></li><li><a aria-label="house" href="https://www.emilycparke.com/" rel="noopener" target="_blank"><i class="fas fa-house big-icon"></i></a></li></ul></div></div><div class="col-12 col-lg-8"><div class="article-style"><p>Emily Parke is an Associate Professor of Philosophy at
