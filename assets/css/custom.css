@@ -208,3 +208,9 @@ a[href="https://hugoblox.com"]{display:none!important}
 .person-card h4 a::after{content:'';position:absolute;inset:0}
 .person-card .network-icon{position:relative;z-index:2}
 .person-card .network-icon a{position:relative;z-index:2}
+/* Whole people card clickable fix 2026-12-28: overlay above bio text, icons above overlay */
+.person-card{position:relative!important;isolation:isolate;cursor:pointer}
+.person-card h4 a::after{content:'';position:absolute;inset:0;z-index:1}
+.person-card img,.person-card p,.person-card .person-initials{pointer-events:none}
+.person-card .network-icon{position:relative;z-index:2;pointer-events:auto}
+.person-card .network-icon a{position:relative;z-index:3;pointer-events:auto}
