@@ -224,3 +224,8 @@ a[href="https://hugoblox.com"]{display:none!important}
 @media (min-width:560px) and (max-width:899px){
 .people-grid--advisors{grid-template-columns:repeat(2,1fr)}
 }
+
+/* Navbar logo emblem like TMB 2026-12-28 */
+.navbar-brand{display:inline-flex;align-items:center;gap:.55rem}
+.navbar-brand::before{content:"";width:34px;height:34px;flex:none;background:url(/media/sapolsn-icon-transparent.png)50%/contain no-repeat}
+@media (max-width:767px){.navbar-brand::before{width:30px;height:30px}}
