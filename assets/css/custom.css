@@ -202,3 +202,9 @@ article:has(#talk_list)>h1{display:none}
 /* Hide docs sidebar + search-modal attribution (Premium licence held) */
 .hb-sidebar-container{display:none!important}
 a[href="https://hugoblox.com"]{display:none!important}
+
+/* Whole people card clickable 2026-12-28 */
+.person-card{position:relative;cursor:pointer}
+.person-card h4 a::after{content:'';position:absolute;inset:0}
+.person-card .network-icon{position:relative;z-index:2}
+.person-card .network-icon a{position:relative;z-index:2}
