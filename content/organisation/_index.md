@@ -6,7 +6,7 @@ title: "Organisation"
 
 - Pierrick Bourrat, Macquarie
 - Qiaoying Lu, Peking
-- Mingjungg Zhang, Fudan
+- Mingjung Zhang, Fudan
 
 ## Advisors
 
